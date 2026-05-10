@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="shortcut icon" href="./fav.png" type="image/x-icon" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="main">
+      <nav>
+        <div class="nav-in">
+          <h2>Productivity Dashboard</h2>
+          <div class="theme">
+            <h4>Change Theme</h4>
+          </div>
+        </div>
+      </nav>
+
+      <section class="allElems">
+        <header>
+          <div class="header1">
+            <h2></h2>
+            <h1>Saturday, 1:00 pm</h1>
+            <h4>Bhopal</h4>
+          </div>
+
+          <div class="header2">
+            <h2>20 °C</h2>
+            <h4>light Rain</h4>
+            <h3 class="Humidity">Humidity 55%</h3>
+            <h3 class="Precipitation">Precipitation 0%</h3>
+            <h3 class="Wind">Wind 20.38 KpH</h3>
+          </div>
+        </header>
+        <div class="allFeatures">
+          <div class="todo elem" id="0">
+            <img
+              src="https://plus.unsplash.com/premium_photo-1681487867978-1b83ce2625c5?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt=""
+            />
+            <h2>To Do List</h2>
+          </div>
+          <div class="daily elem" id="1">
+            <img
+              src="https://plus.unsplash.com/premium_photo-1721225464880-0f42e06dbe08?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt=""
+            />
+            <h2>Daily Planner</h2>
+          </div>
+          <div class="motivation elem" id="2">
+            <img
+              src="https://plus.unsplash.com/premium_photo-1694822449484-072a196d4696?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt=""
+            />
+            <h2>Motivation</h2>
+          </div>
+          <div class="pomodoro elem" id="3">
+            <img
+              src="https://plus.unsplash.com/premium_photo-1733317494230-589672d50467?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDM0fHx8ZW58MHx8fHx8"
+              alt=""
+            />
+            <h2>Pomodoro Timer</h2>
+          </div>
+        </div>
+      </section>
+
+      <section class="fullElem todo-list-fullpage">
+        <button class="back" id="0">Close</button>
+        <h2>Your Personalised To Do List</h2>
+
+        <div class="todo-container">
+          <div class="addTask">
+            <form>
+              <input
+                id="task-input"
+                type="text"
+                placeholder="Enter Your Task"
+              />
+              <textarea placeholder="Details"></textarea>
+              <div class="mark-imp">
+                <input type="checkbox" name="" id="check" />
+                <label for="check">Mark As Important!</label>
+              </div>
+              <button>Add Task</button>
+            </form>
+          </div>
+          <div class="allTask">
+            <div class="task">
+              <h5>Geym jao</h5>
+              <button>Mark As Completed</button>
+            </div>
+            <div class="task">
+              <h5>Geym jao</h5>
+              <button>Mark As Completed</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="fullElem daily-planner-fullpage">
+        <button class="back" id="1">Close</button>
+        <h2>plan your day to be more productive</h2>
+
+        <div class="day-planner"></div>
+      </section>
+
+      <section class="fullElem motivation-fullpage">
+        <button class="back" id="2">Close</button>
+        <div class="motivation-fullpage-container">
+          <div class="motivation-container">
+            <div class="motivation-wrapper">
+              <img src="./icons8-quote-100.png" alt="" />
+              <div class="motivation-1">
+                <h2>Quote of the day</h2>
+              </div>
+              <div class="motivation-2">
+                <h1></h1>
+              </div>
+              <div class="motivation-3">
+                <h2></h2>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="fullElem pomodoro-fullpage">
+        <button class="back" id="3">Close</button>
+        <h2>Study With Me</h2>
+
+        <h4 class="session">Work Session</h4>
+
+        <div class="pomo-timer">
+          <h1>25:00</h1>
+          <button class="start-timer">Start</button>
+          <button class="pause-timer">Pause</button>
+          <button class="reset-timer">Reset</button>
+        </div>
+      </section>
+
+      <section class="fullElem daily-goals-fullpage">
+        <button class="back" id="4">Close</button>
+        Daily Goals
+      </section>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
